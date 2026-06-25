@@ -188,9 +188,6 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     const chat = state.chats.find((c) => c.id === chatId);
     if (chat) {
       dispatch({ type: 'SET_ACTIVE_CHARACTER', payload: chat.characterId });
-      if (chat.modelId) {
-        dispatch({ type: 'SET_ACTIVE_MODEL', payload: chat.modelId });
-      }
     }
   }, [state.chats]);
 
